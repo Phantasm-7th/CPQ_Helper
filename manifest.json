@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "CPQ 全能效率助手 (四连+表格+导出)",
+  "version": "3.2",
+  "content_scripts": [
+    {
+      "matches": ["https://*.cpq.cloud.sap/*"],
+      "all_frames": true,
+      "world": "MAIN",
+      "run_at": "document_idle",
+      "js": ["run.js", "ptable.js", "download.js", "batch_index.js", "batch_rdd.js"]
+    }
+  ]
+}
