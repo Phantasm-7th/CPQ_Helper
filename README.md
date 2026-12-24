@@ -2,7 +2,6 @@
 
 > 零第三方插件依赖（无需 Tampermonkey），纯本地安全运行的 SAP CPQ 网页端自动化效率扩展。
 
-![功能清单](./功能说明2026-12-11.png)
 
 ## ✨ 六大核心功能模块
 1. **⚡ 一键四连（`run.js`）**：严格按序执行 `Get Costing` → `Get Lead Time` → `Save Quote` → `Update Sales Quote` → 自动弹窗确认 `Yes`（内置底层网络请求与加载遮罩三重严格等待）。
